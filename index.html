@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gladis Boutique — Modern African Fashion</title>
+  <meta name="description" content="Gladis Boutique — stylish local fashion, made with love in Lagos. Browse collections, book fittings, or contact us on WhatsApp." />
+  <style>
+    :root{
+      --accent:#C7548A;
+      --muted:#666;
+      --bg:#fff;
+      --card:#fbfbfb;
+      --max-width:1100px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#fff 0%,#fff 100%);color:#111}
+    .container{max-width:var(--max-width);margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#FF8FB1);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px}
+    nav a{margin-left:16px;text-decoration:none;color:var(--muted);font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;padding:28px 0}
+    .hero-grid{display:flex;flex-direction:column;gap:12px}
+    h1{margin:0;font-size:28px}
+    p.lead{margin:0;color:var(--muted)}
+    .cta{display:flex;gap:12px;margin-top:12px}
+    .btn{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700;display:inline-block}
+    .btn--ghost{background:transparent;border:2px solid var(--accent);color:var(--accent)}
+    .card-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+    .card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+    .product-img{width:100%;height:180px;background:#eee;border-radius:8px;object-fit:cover}
+    section{padding:18px 0}
+    .grid-2{display:grid;grid-template-columns:1fr 380px;gap:18px}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+    footer{padding:20px 0;text-align:center;color:var(--muted);font-size:14px}
+    .whatsapp{display:inline-flex;gap:8px;align-items:center}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .card-row{grid-template-columns:repeat(2,1fr)}
+      .grid-2{grid-template-columns:1fr}
+    }
+    @media (max-width:520px){
+      .card-row{grid-template-columns:1fr}
+      h1{font-size:22px}
+      .logo{width:48px;height:48px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">GB</div>
+        <div>
+          <div style="font-weight:800">Gladis Boutique</div>
+          <div style="font-size:12px;color:var(--muted)">Lagos — Contemporary African Fashion</div>
+        </div>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#collections">Collections</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-grid">
+          <h1 id="hero-heading">Beautiful, handcrafted looks — ready for Lagos</h1>
+          <p class="lead">Contemporary and traditional pieces, bespoke fittings, and fast local delivery. Browse our collections or book a fitting through WhatsApp.</p>
+          <div class="cta">
+            <a class="btn" href="#collections">See Collections</a>
+            <a class="btn btn--ghost whatsapp" id="wa-hero" href="#contact">Message on WhatsApp</a>
+          </div>
+
+          <div class="card-row" aria-hidden="false">
+            <article class="card">
+              <h3 style="margin:0 0 8px 0">New Arrivals</h3>
+              <img src="https://images.unsplash.com/photo-1520975917659-7a3e0c0f0d1b?q=80&w=1200&auto=format&fit=crop&crop=faces" alt="Model wearing dress" class="product-img">
+              <p style="margin-top:8px;color:var(--muted)">Fresh fabrics, bold prints — drop-in ready.</p>
+            </article>
+            <article class="card">
+              <h3 style="margin:0 0 8px 0">Tailor-made</h3>
+              <img src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?q=80&w=1200&auto=format&fit=crop&crop=faces" alt="Dress being tailored" class="product-img">
+              <p style="margin-top:8px;color:var(--muted)">Book a fitting and get a perfectly fitted piece.</p>
+            </article>
+            <article class="card">
+              <h3 style="margin:0 0 8px 0">Quick Delivery</h3>
+              <img src="https://images.unsplash.com/photo-1510557880182-3dc1f7b5d6b6?q=80&w=1200&auto=format&fit=crop&crop=faces" alt="Delivery" class="product-img">
+              <p style="margin-top:8px;color:var(--muted)">Same-day pickup in Lagos Island, 24–48h delivery across the city.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" aria-labelledby="about-heading">
+        <div class="grid-2">
+          <div>
+            <h2 id="about-heading">About Gladis Boutique</h2>
+            <p style="color:var(--muted)">Gladis Boutique blends modern cuts with local textile traditions. We create ready-to-wear collections and bespoke garments — each piece made with care.</p>
+            <ul style="color:var(--muted)">
+              <li>Custom fittings and alterations</li>
+              <li>Online ordering & local delivery</li>
+              <li>Showcase for rising designers</li>
+            </ul>
+          </div>
+          <aside class="card">
+            <strong>Location</strong>
+            <p style="margin:6px 0 0 0;color:var(--muted)">1 Oshodi Rd, Orile Oshodi, Lagos</p>
+            <p style="margin:8px 0 0 0"><strong>Phone:</strong> <a href="tel:+2347085686874">+234 708 568 6874</a></p>
+            <p style="margin:8px 0 0 0"><strong>Open:</strong> Mon–Sat 9:00–18:00</p>
+            <div style="margin-top:12px">
+              <a class="btn whatsapp" id="wa-contact" href="#contact">Chat on WhatsApp</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="collections" aria-labelledby="collections-heading">
+        <h2 id="collections-heading">Collections</h2>
+        <div class="card-row" style="margin-top:12px">
+          <div class="card">
+            <h4 style="margin:0 0 8px 0">Everyday Prints</h4>
+            <p style="color:var(--muted);margin:0">Light fabrics and wearable prints for daily wear.</p>
+            <p style="font-weight:800;margin-top:10px">From ₦10,000</p>
+          </div>
+          <div class="card">
+            <h4 style="margin:0 0 8px 0">Evening Wear</h4>
+            <p style="color:var(--muted);margin:0">Statement pieces for weddings and events.</p>
+            <p style="font-weight:800;margin-top:10px">From ₦25,000</p>
+          </div>
+          <div class="card">
+            <h4 style="margin:0 0 8px 0">Bespoke Tailoring</h4>
+            <p style="color:var(--muted);margin:0">Fully custom pieces — measurements and fabric choices.</p>
+            <p style="font-weight:800;margin-top:10px">From ₦18,000</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery" aria-hidden="false">
+          <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=800&auto=format&fit=crop&crop=faces" alt="Gallery image 1">
+          <img src="https://images.unsplash.com/photo-1520975917659-7a3e0c0f0d1b?q=80&w=800&auto=format&fit=crop&crop=faces" alt="Gallery image 2">
+          <img src="https://images.unsplash.com/photo-1543163521-1bf539c55f8c?q=80&w=800&auto=format&fit=crop&crop=faces" alt="Gallery image 3">
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact & Bookings</h2>
+        <p style="color:var(--muted)">Message us on WhatsApp for faster replies. Or fill the form below and we'll get back within 24 hours.</p>
+
+        <form id="contact-form" style="display:grid;gap:8px;max-width:720px">
+          <label>
+            <span style="display:block;font-weight:700">Your name</span>
+            <input name="name" required placeholder="Jane Doe" style="width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6">
+          </label>
+          <label>
+            <span style="display:block;font-weight:700">Phone or WhatsApp</span>
+            <input name="phone" required placeholder="+234 70x xxx xxxx" style="width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6">
+          </label>
+          <label>
+            <span style="display:block;font-weight:700">Message</span>
+            <textarea name="message" rows="4" placeholder="Tell us what you'd like — fabric, size, event date..." style="width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6"></textarea>
+          </label>
+          <div style="display:flex;gap:8px">
+            <button type="submit" class="btn">Send message</button>
+            <a class="btn whatsapp" id="wa-form" href="#">Message on WhatsApp</a>
+          </div>
+          <div id="form-result" aria-live="polite" style="color:var(--muted);font-size:14px"></div>
+        </form>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© Gladis Boutique — Built by <strong>You</strong></div>
+      <div style="margin-top:6px;color:var(--muted)">Made for local businesses in Lagos • <a href="#contact">Contact</a></div>
+    </footer>
+  </div>
+
+  <script>
+    // WhatsApp phone number (international format without spaces). Update if you want.
+    const WA_NUMBER = '2347085686874';
+
+    function waLink(text='Hi, I\'m interested in Gladis Boutique'){
+      const encoded = encodeURIComponent(text);
+      return `https://wa.me/${WA_NUMBER}?text=${encoded}`;
+    }
+
+    document.getElementById('wa-hero').addEventListener('click', function(e){
+      e.preventDefault();
+      window.open(waLink('Hello! I saw your website and I\'d like to ask about your collections.'), '_blank');
+    });
+    document.getElementById('wa-contact').addEventListener('click', function(e){
+      e.preventDefault();
+      window.open(waLink('Hi! I want to book a fitting.'), '_blank');
+    });
+    document.getElementById('wa-form').addEventListener('click', function(e){
+      e.preventDefault();
+      const name = document.querySelector('input[name="name"]').value || 'Name';
+      const phone = document.querySelector('input[name="phone"]').value || '';
+      const message = document.querySelector('textarea[name="message"]').value || '';
+      const text = `Hi, my name is ${name}. ${message} ${phone}`;
+      window.open(waLink(text), '_blank');
+    });
+
+    // Simple client-side form handler (demo only — no server). Shows a success message.
+    document.getElementById('contact-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      const result = document.getElementById('form-result');
+      result.textContent = 'Thanks — your message was recorded locally. Use WhatsApp for fastest reply.';
+      // Optionally clear the form
+      this.reset();
+    });
+
+    // Accessibility: enable keyboard focus on buttons
+    document.querySelectorAll('.btn').forEach(b=>b.setAttribute('tabindex','0'));
+  </script>
+</body>
+</html>
